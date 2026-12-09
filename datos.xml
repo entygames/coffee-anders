@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="catalogo.xsd">
+  <cafe id="jarabacoa">
+    <nombre>Ander de Jarabacoa</nombre>
+    <origen>Jarabacoa</origen>
+    <tueste>Medio</tueste>
+    <notas>Cacao y caramelo</notas>
+    <precio>480</precio>
+  </cafe>
+  <cafe id="constanza">
+    <nombre>Luz de Constanza</nombre>
+    <origen>Constanza</origen>
+    <tueste>Claro</tueste>
+    <notas>Mandarina y miel</notas>
+    <precio>520</precio>
+  </cafe>
+  <cafe id="ocoa">
+    <nombre>Sombra de Ocoa</nombre>
+    <origen>San José de Ocoa</origen>
+    <tueste>Oscuro</tueste>
+    <notas>Chocolate amargo y nuez</notas>
+    <precio>490</precio>
+  </cafe>
+  <cafe id="polo">
+    <nombre>Loma de Polo</nombre>
+    <origen>Polo, Barahona</origen>
+    <tueste>Medio</tueste>
+    <notas>Panela y almendra</notas>
+    <precio>510</precio>
+  </cafe>
+  <cafe id="bahoruco">
+    <nombre>Flor de Bahoruco</nombre>
+    <origen>Sierra de Bahoruco</origen>
+    <tueste>Claro</tueste>
+    <notas>Flores y durazno</notas>
+    <precio>550</precio>
+  </cafe>
+  <cafe id="banica">
+    <nombre>Tarde de Bánica</nombre>
+    <origen>Bánica, Elías Piña</origen>
+    <tueste>Oscuro</tueste>
+    <notas>Cacao y especias</notas>
+    <precio>500</precio>
+  </cafe>
+</catalogo>

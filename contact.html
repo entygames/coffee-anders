@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Coffee Ander</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Coffee Ander<span>.</span></a>
+      <nav aria-label="Navegación principal"><a href="index.html">Inicio</a> <a href="about.html">Nosotros</a> <a href="catalog.html">Catálogo</a> <a href="contact.html" aria-current="page">Contacto</a></nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="wrap section split" aria-labelledby="titulo">
+      <div class="intro">
+        <p class="eyebrow">Contacto</p>
+        <h1 id="titulo">Conversemos.</h1>
+        <p class="lead">Prueba el formulario con una pregunta sobre origen, tueste o preparación. Es una demostración académica y no envía mensajes.</p>
+      </div>
+      <form id="contact-form" aria-label="Formulario de contacto">
+        <p>Todos los campos son obligatorios.</p>
+        <label for="nombre">Nombre
+          <input id="nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="nombre-error">
+          <span class="field-error" id="nombre-error"></span>
+        </label>
+        <label for="correo">Correo electrónico
+          <input id="correo" name="correo" autocomplete="email" type="email" required maxlength="150" aria-describedby="correo-error">
+          <span class="field-error" id="correo-error"></span>
+        </label>
+        <label for="mensaje">Mensaje
+          <textarea id="mensaje" name="mensaje" required minlength="10" maxlength="1000" rows="5" aria-describedby="mensaje-hint mensaje-error"></textarea>
+          <small id="mensaje-hint">Entre 10 y 1,000 caracteres.</small>
+          <span class="field-error" id="mensaje-error"></span>
+        </label>
+        <button class="button" type="submit">Validar mensaje</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>Coffee Ander · República Dominicana</span><span>Proyecto académico</span></div></footer>
+</body>
+</html>

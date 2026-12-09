@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Texto">
+    <xs:restriction base="xs:token"><xs:minLength value="1"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Tueste">
+    <xs:restriction base="xs:token">
+      <xs:enumeration value="Claro"/>
+      <xs:enumeration value="Medio"/>
+      <xs:enumeration value="Oscuro"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="cafe" minOccurs="6" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nombre" type="Texto"/>
+              <xs:element name="origen" type="Texto"/>
+              <xs:element name="tueste" type="Tueste"/>
+              <xs:element name="notas" type="Texto"/>
+              <xs:element name="precio" type="xs:positiveInteger"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
